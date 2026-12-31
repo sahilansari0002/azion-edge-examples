@@ -1,3 +1,18 @@
+<a name="overview"></a>
+<img src=".github/project-guide.svg" width="100%" alt="Azion Samples · Edge computing · JavaScript · Edge Functions">
+
+<p align="center"><a href="https://github.com/aziontech/azion-samples"><strong>Upstream ↗</strong></a> &nbsp; ✦ &nbsp; <a href="CONTRIBUTING.md"><strong>Contributing</strong></a> &nbsp; ✦ &nbsp; <a href="LICENSE"><strong>License</strong></a></p>
+
+**Azion Samples** · A library of edge function examples and deployment templates. Start with a minimal response before exploring request routing.
+
+| Explore | What to look for |
+| :--- | :--- |
+| [`hello-world.js`](samples/edge-functions-application/hello-world.js) | Trace the request handler and response. |
+| [`a-b-testing.js`](samples/edge-functions-application/a-b-testing.js) | Compare how traffic can be split. |
+| [`README.md`](samples/delay/README.md) | Read the delay example instructions. |
+
+---
+
 # Azion Samples and Templates
 
 [![MIT License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
